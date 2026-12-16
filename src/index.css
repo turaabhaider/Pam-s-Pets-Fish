@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --font-editorial: "Playfair Display", Georgia, serif;
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: #F8F5EC;
+    color: #282C28;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F8F5EC;
+    color: #282C28;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  .font-editorial {
+    font-family: var(--font-editorial);
+  }
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
